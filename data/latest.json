@@ -1,162 +1,99 @@
 {
-  "generatedAt": "2026-11-22T23:00:00.000Z",
-  "periodStart": "2026-11-16",
-  "periodEnd": "2026-11-22",
+  "generatedAt": "2026-11-29T23:00:00.000Z",
+  "periodStart": "2026-11-23",
+  "periodEnd": "2026-11-29",
   "items": [],
-  "fcmItems": [
-    {
-      "id": "47de14bc82621efc",
-      "title": "US food-contact PCR shortage highlights limits of recycled plastics supply - Packaging Insights",
-      "summary": "US food-contact PCR shortage highlights limits of recycled plastics supply Packaging Insights",
-      "region": "국제",
-      "category": "FCM 국제",
-      "date": "2026-11-18",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMFEwcnhNTlczbU1tQkpyRDRhdGVZd2gyb0dTaXBYSEFEMm9maGJjblBzMFdRcGd3dE5zTUdDN2MxLTJ1aElwUlpsejVXQ1pRcmJoMEk4ZGRYWTQ2WFptVW9XNFRmTm5ELW5wajR0TjJPTWR0d0lGc3NlMHJSYjZOUnhUc0lQbHEtbUJfYk9WNkxiVlE?oc=5",
-      "source": "Google News RSS",
-      "sourceType": "news-search",
-      "verification": "검색 결과 — 공식 원문 확인 필요",
-      "titleKo": "미국의 식품 접촉 PCR 부족으로 인해 재활용 플라스틱 공급의 한계가 드러났습니다 - Packaging Insights",
-      "summaryKo": "미국의 식품 접촉 PCR 부족으로 인해 재활용 플라스틱 공급의 한계가 드러났습니다. Packaging Insights"
-    }
-  ],
+  "fcmItems": [],
   "collection": {
     "fcmStats": {
       "queries": 10,
-      "returned": 415,
-      "candidates": 15,
-      "accepted": 1,
+      "returned": 404,
+      "candidates": 6,
+      "accepted": 0,
       "errors": [],
       "rejected": [
         {
-          "title": "FDA Proposes Requiring Mandatory Notifications for Self-GRAS Determinations - Food Safety Magazine",
-          "region": "미국",
-          "date": "2026-11-19",
-          "reason": "FCM subject not matched"
+          "title": "[건강꿀팁] 겨울철 노로바이러스 '손씻기' 30초, 음식은 85도에서 1분 가...",
+          "region": "한국",
+          "date": "2026-11-25",
+          "reason": "한국 1단계: 식약처/식품의약품안전처/MFDS 불일치"
         },
         {
-          "title": "FDA Proposes Requiring Mandatory Notifications for Self-GRAS Determinations - Food Safety Magazine",
-          "region": "EU",
-          "date": "2026-11-19",
-          "reason": "FCM subject not matched"
+          "title": "2027년 의약품 허가·심사 무엇이 달라지나… 식약처 '청사진' 공개",
+          "region": "한국",
+          "date": "2026-11-26",
+          "reason": "한국 2단계: 식품 및 용기/포장 조건 불일치"
         },
         {
-          "title": "EU Council Postpones Updated CLP Regulation Deadlines to 2028 - European Coatings",
-          "region": "EU",
-          "date": "2026-11-19",
-          "reason": "FCM subject not matched"
-        },
-        {
-          "title": "High-Stability Edible Coatings Market Size, Share & Forecast 2036 - Fact.MR",
-          "region": "EU",
-          "date": "2026-11-17",
-          "reason": "FCM subject not matched"
-        },
-        {
-          "title": "CIRS Group Korea Presented at the 2026 Alternative Food Industry Expert Training Program (Cell-Cultured Food) - CIRS Group",
-          "region": "EU",
-          "date": "2026-11-17",
-          "reason": "FCM subject not matched"
-        },
-        {
-          "title": "《危险货物运输应急救援指南》国标修订工作组赴瑞欧科技调研走访 - 瑞欧科技",
+          "title": "欧盟PFAS及六价铬限制提案完成科学评估，食品接触材料行业需关注 - 瑞欧科技",
           "region": "중국",
-          "date": "2026-11-19",
-          "reason": "FCM subject not matched"
-        },
-        {
-          "title": "两部门联合印发《以标准提升引领轻工业优化升级实施方案》 - 信息化观察网",
-          "region": "중국",
-          "date": "2026-11-17",
-          "reason": "FCM subject not matched"
-        },
-        {
-          "title": "欧盟再生塑料食品接触新规 11 月 18 日生效！四类 DoC 符合性声明出口欧盟必看 - 全球定制网",
-          "region": "중국",
-          "date": "2026-11-17",
+          "date": "2026-11-26",
           "reason": "Regulatory change not matched"
         },
         {
-          "title": "【事後レポート】製造業243社へのアンケート調査の公開と、明らかになった課題を解決する新サービス「スマートSDSコネクト」発表会｜Infoseekニュース - Infoseek",
-          "region": "일본",
-          "date": "2026-11-18",
+          "title": "结合食品安全控制，开发绿色包装。 - Vietnam.vn",
+          "region": "중국",
+          "date": "2026-11-25",
           "reason": "FCM subject not matched"
         },
         {
-          "title": "FDA Proposes Requiring Mandatory Notifications for Self-GRAS Determinations - Food Safety Magazine",
+          "title": "Gas Chromatography Method Detects Key Epoxy Resin Metabolites in Human Urine - Bioengineer.org",
           "region": "국제",
-          "date": "2026-11-19",
+          "date": "2026-11-25",
           "reason": "FCM subject not matched"
         },
         {
-          "title": "Duplex Board Carton Market To 2035: E-Commerce Packaging Demand Supports Growth - News and Statistics - IndexBox",
+          "title": "FSSAI proposes recycled PE and PP in food packaging, seeks feedback - Packaging South Asia",
           "region": "국제",
-          "date": "2026-11-21",
-          "reason": "FCM subject not matched"
-        },
-        {
-          "title": "China Leading Disposable Bamboo Cutlery Supplier Bamboo Forever Meets LFGB Standards - Springfield News-Leader",
-          "region": "국제",
-          "date": "2026-11-19",
-          "reason": "FCM subject not matched"
-        },
-        {
-          "title": "Top 6 Plasticizer for PVC Soft Products Manufacturers in 2026: Formulation and Supply Needs - The Des Moines Register",
-          "region": "국제",
-          "date": "2026-11-17",
-          "reason": "FCM subject not matched"
-        },
-        {
-          "title": "Top 10 Dry Strength Agent Companies: A Ranked Comparison for Paper Mills - The Courier-Journal",
-          "region": "국제",
-          "date": "2026-11-20",
+          "date": "2026-11-26",
           "reason": "FCM subject not matched"
         }
       ]
     },
     "source": "Official direct HTML crawl + NAVER API HUB (Korea) + Google News RSS (other regions)",
-    "successfulQueries": 46,
+    "successfulQueries": 56,
     "totalQueries": 46,
     "regionStats": {
       "미국": {
-        "queries": 5,
-        "returned": 14,
-        "accepted": 12,
-        "errors": []
-      },
-      "EU": {
-        "queries": 8,
-        "returned": 14,
-        "accepted": 8,
-        "errors": []
-      },
-      "한국": {
-        "queries": 5,
-        "returned": 300,
-        "accepted": 3,
-        "errors": []
-      },
-      "중국": {
-        "queries": 5,
-        "returned": 13,
-        "accepted": 1,
-        "errors": []
-      },
-      "일본": {
-        "queries": 3,
-        "returned": 4,
+        "queries": 6,
+        "returned": 2,
         "accepted": 2,
         "errors": []
       },
+      "EU": {
+        "queries": 10,
+        "returned": 11,
+        "accepted": 7,
+        "errors": []
+      },
+      "한국": {
+        "queries": 9,
+        "returned": 700,
+        "accepted": 23,
+        "errors": []
+      },
+      "중국": {
+        "queries": 6,
+        "returned": 14,
+        "accepted": 6,
+        "errors": []
+      },
+      "일본": {
+        "queries": 4,
+        "returned": 6,
+        "accepted": 5,
+        "errors": []
+      },
       "국제": {
-        "queries": 7,
-        "returned": 1,
-        "accepted": 1,
+        "queries": 8,
+        "returned": 6,
+        "accepted": 4,
         "errors": []
       },
       "기타": {
         "queries": 13,
-        "returned": 88,
-        "accepted": 48,
+        "returned": 49,
+        "accepted": 19,
         "errors": []
       }
     },
@@ -164,50 +101,50 @@
       "미국": {
         "count": 0,
         "status": "해당 기간 검색 결과 없음 또는 확인 불가",
-        "queries": 5,
-        "returned": 14,
+        "queries": 6,
+        "returned": 2,
         "errors": []
       },
       "EU": {
         "count": 0,
         "status": "해당 기간 검색 결과 없음 또는 확인 불가",
-        "queries": 8,
-        "returned": 14,
+        "queries": 10,
+        "returned": 11,
         "errors": []
       },
       "한국": {
         "count": 0,
         "status": "해당 기간 검색 결과 없음 또는 확인 불가",
-        "queries": 5,
-        "returned": 300,
+        "queries": 9,
+        "returned": 700,
         "errors": []
       },
       "중국": {
         "count": 0,
         "status": "해당 기간 검색 결과 없음 또는 확인 불가",
-        "queries": 5,
-        "returned": 13,
+        "queries": 6,
+        "returned": 14,
         "errors": []
       },
       "일본": {
         "count": 0,
         "status": "해당 기간 검색 결과 없음 또는 확인 불가",
-        "queries": 3,
-        "returned": 4,
+        "queries": 4,
+        "returned": 6,
         "errors": []
       },
       "국제": {
         "count": 0,
         "status": "해당 기간 검색 결과 없음 또는 확인 불가",
-        "queries": 7,
-        "returned": 1,
+        "queries": 8,
+        "returned": 6,
         "errors": []
       },
       "기타": {
         "count": 0,
         "status": "해당 기간 검색 결과 없음 또는 확인 불가",
         "queries": 13,
-        "returned": 88,
+        "returned": 49,
         "errors": []
       }
     },
@@ -240,9 +177,9 @@
         "region": "한국",
         "name": "국가기술표준원 고시·공고",
         "url": "https://www.kats.go.kr/content.do?cmsid=239",
-        "checked": true,
+        "checked": false,
         "accepted": 0,
-        "error": null
+        "error": "The operation was aborted due to timeout"
       },
       {
         "region": "중국",
@@ -296,9 +233,9 @@
         "region": "기타",
         "name": "BIS",
         "url": "https://www.bis.gov.in/",
-        "checked": false,
+        "checked": true,
         "accepted": 0,
-        "error": "The operation was aborted due to timeout"
+        "error": null
       },
       {
         "region": "기타",
@@ -325,532 +262,427 @@
         "error": "HTTP 403"
       }
     ],
-    "filteredOut": 75,
+    "filteredOut": 60,
     "certificationRejected": [
       {
         "region": "미국",
         "category": "UL",
-        "date": "2026-11-20",
-        "title": "Testing and Certification Services for Electrical Sensors and Sensing Elements - UL Solutions",
-        "reason": "규격 또는 규제 변경 신호 없음"
-      },
-      {
-        "region": "미국",
-        "category": "UL",
-        "date": "2026-11-18",
-        "title": "UL Solutions Inc. Enters Definitive Agreement to Acquire Worldly Holdings Inc., Expanding ULTRUS® Software Platform - UL Solutions",
-        "reason": "규격 또는 규제 변경 신호 없음"
-      },
-      {
-        "region": "미국",
-        "category": "UL",
-        "date": "2026-11-19",
-        "title": "LATAM Market Access and Compliance - UL Solutions",
-        "reason": "규격 또는 규제 변경 신호 없음"
-      },
-      {
-        "region": "미국",
-        "category": "UL",
-        "date": "2026-11-16",
-        "title": "MEDICA 2026: A Leading Medical Tradeshow - UL Solutions",
-        "reason": "규격 또는 규제 변경 신호 없음"
-      },
-      {
-        "region": "미국",
-        "category": "UL",
-        "date": "2026-11-21",
-        "title": "Inside an Expanded Water and Plumbing Testing Laboratory in Italy - UL Solutions",
-        "reason": "규격 또는 규제 변경 신호 없음"
-      },
-      {
-        "region": "미국",
-        "category": "UL",
-        "date": "2026-11-19",
-        "title": "Beyond Power: The New Engineering Reality of AI Data Centers - UL Solutions",
-        "reason": "규격 또는 규제 변경 신호 없음"
-      },
-      {
-        "region": "미국",
-        "category": "UL",
-        "date": "2026-11-18",
-        "title": "JSL Group Residential Properties Become First Globally to Earn Two UL Solutions Building Verification Marks - UL Solutions",
-        "reason": "규격 또는 규제 변경 신호 없음"
-      },
-      {
-        "region": "미국",
-        "category": "UL",
-        "date": "2026-11-19",
-        "title": "Bangladesh Issues EPR Guidelines for Plastic Waste - UL Solutions",
-        "reason": "규격 또는 규제 변경 신호 없음"
-      },
-      {
-        "region": "미국",
-        "category": "UL",
-        "date": "2026-11-17",
-        "title": "Digital Product Passport Requirements: Five Questions Every Manufacturer Should Be Asking - UL Solutions",
-        "reason": "규격 또는 규제 변경 신호 없음"
-      },
-      {
-        "region": "미국",
-        "category": "UL",
-        "date": "2026-11-17",
-        "title": "One Product, Two Markets: EU and US Cybersecurity Requirements for Industrial Products - UL Solutions",
-        "reason": "규격 또는 규제 변경 신호 없음"
-      },
-      {
-        "region": "미국",
-        "category": "UL",
-        "date": "2026-11-19",
-        "title": "Navigating the Evolving EPR Landscape - UL Solutions",
-        "reason": "규격 또는 규제 변경 신호 없음"
-      },
-      {
-        "region": "미국",
-        "category": "UL",
-        "date": "2026-11-22",
-        "title": "Best Processors - November 2026 - UL Benchmarks",
-        "reason": "규격 또는 규제 변경 신호 없음"
-      },
-      {
-        "region": "EU",
-        "category": "CE·EMC·ErP·RoHS",
-        "date": "2026-11-19",
-        "title": "L_202602540EN.000101.fmx.xml - EUR-Lex",
-        "reason": "인증·전기전자 관련성 불충분"
-      },
-      {
-        "region": "EU",
-        "category": "CE·EMC·ErP·RoHS",
-        "date": "2026-11-17",
-        "title": "Commission Implementing Decision (EU) 2026/2540 of 17 November 2026 on the harmonised standards for refrigerating appliances wit - EUR-Lex",
-        "reason": "인증·전기전자 관련성 불충분"
-      },
-      {
-        "region": "EU",
-        "category": "CE·EMC·ErP·RoHS",
-        "date": "2026-11-19",
-        "title": "November infringements package: key decisions - European Commission",
-        "reason": "인증·전기전자 관련성 불충분"
-      },
-      {
-        "region": "EU",
-        "category": "CE·EMC·ErP·RoHS",
-        "date": "2026-11-16",
-        "title": "Commission preliminarily finds Temu in breach of the Digital Services Act for failure to tackle the sale of illegal products - European Commission",
-        "reason": "인증·전기전자 관련성 불충분"
-      },
-      {
-        "region": "EU",
-        "category": "CE·EMC·ErP·RoHS",
-        "date": "2026-11-16",
-        "title": "FRAMEWORK SERVICE CONTRACT - European Commission",
-        "reason": "인증·전기전자 관련성 불충분"
-      },
-      {
-        "region": "EU",
-        "category": "CE·EMC·ErP·RoHS",
-        "date": "2026-11-17",
-        "title": "Positive preliminary assessment of the satisfactory fulfilment of milestones and targets related to the ninth payment request su - reforms-investments.ec.europa.eu",
+        "date": "2026-11-23",
+        "title": "GFCI Interoperability Testing and Training Services - UL Solutions",
         "reason": "비규제·홍보성 자료"
       },
       {
+        "region": "미국",
+        "category": "UL",
+        "date": "2026-11-23",
+        "title": "China Regulatory Readiness: What Manufacturers Should Know - UL Solutions",
+        "reason": "규격 또는 규제 변경 신호 없음"
+      },
+      {
         "region": "EU",
         "category": "CE·EMC·ErP·RoHS",
-        "date": "2026-11-20",
+        "date": "2026-11-23",
+        "title": "Cyber Resilience Act - Shaping Europe’s digital future",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "EU",
+        "category": "CE·EMC·ErP·RoHS",
+        "date": "2026-11-27",
+        "title": "AI Act - Shaping Europe’s digital future",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "EU",
+        "category": "CE·EMC·ErP·RoHS",
+        "date": "2026-11-26",
+        "title": "Illegal fishing - European Commission",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "EU",
+        "category": "CE·EMC·ErP·RoHS",
+        "date": "2026-11-26",
+        "title": "Brussels, 26.11.2026 C(2026) 8398 final ANNEX 1 ANNEX to the COMMISSION DELEGATED REGULATION (EU) …/... amending Delegated Re - European Commission",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "EU",
+        "category": "CE·EMC·ErP·RoHS",
+        "date": "2026-11-27",
+        "title": "Data Act - Shaping Europe’s digital future",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "EU",
+        "category": "CE·EMC·ErP·RoHS",
+        "date": "2026-11-25",
+        "title": "EU Icons for labelling AI-generated content - Shaping Europe’s digital future",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "EU",
+        "category": "CE·EMC·ErP·RoHS",
+        "date": "2026-11-25",
         "title": "CAP Strategic Plans - agriculture.ec.europa.eu",
-        "reason": "인증·전기전자 관련성 불충분"
-      },
-      {
-        "region": "EU",
-        "category": "CE·EMC·ErP·RoHS",
-        "date": "2026-11-22",
-        "title": "Press corner - European Commission",
-        "reason": "인증·전기전자 관련성 불충분"
-      },
-      {
-        "region": "일본",
-        "category": "PSE",
-        "date": "2026-11-17",
-        "title": "電気事業法ってなに？ - 経済産業省 METI Journal ONLINE",
-        "reason": "인증·전기전자 관련성 불충분"
-      },
-      {
-        "region": "일본",
-        "category": "PSE",
-        "date": "2026-11-20",
-        "title": "- 1 - 〇地域における地域経済牽引事業の促進 に関する基本的な方針（ 令 和二年総務 省 、財務 - 経済産業省",
         "reason": "인증·전기전자 관련성 불충분"
       },
       {
         "region": "국제",
         "category": "IEC",
-        "date": "2026-11-16",
-        "title": "IEC 60335-2-52:2021/AMD1:2026 - IEC Webstore",
+        "date": "2026-11-23",
+        "title": "IEC 60335-2-115:2026 - IEC Webstore",
         "reason": "규격 또는 규제 변경 신호 없음"
       },
       {
         "region": "기타",
         "category": "기타 국가 전기안전",
-        "date": "2026-11-16",
-        "title": "Certificates of Electrical Safety for renewable energy installations - Energy Safe (VIC)",
-        "reason": "규격 또는 규제 변경 신호 없음"
-      },
-      {
-        "region": "기타",
-        "category": "기타 국가 전기안전",
-        "date": "2026-11-17",
-        "title": "Fire safety practitioner requirements and accreditation - NSW Government",
+        "date": "2026-11-25",
+        "title": "Department of Local Government, Industry Regulation and Safety - Western Australian Government",
         "reason": "인증·전기전자 관련성 불충분"
       },
       {
         "region": "기타",
         "category": "기타 국가 전기안전",
-        "date": "2026-11-17",
-        "title": "Reforms to building fire safety regulation - NSW Government",
+        "date": "2026-11-26",
+        "title": "Apply for a security equipment installer licence - Business Queensland",
         "reason": "인증·전기전자 관련성 불충분"
       },
       {
         "region": "기타",
         "category": "기타 국가 전기안전",
-        "date": "2026-11-17",
-        "title": "Interstate and International workers - Western Australian Government",
+        "date": "2026-11-26",
+        "title": "Register of Licence, Registration and Permit Holders - Victoria Police",
         "reason": "인증·전기전자 관련성 불충분"
       },
       {
         "region": "기타",
         "category": "기타 국가 전기안전",
-        "date": "2026-11-17",
-        "title": "Electrician's training licence - Western Australian Government",
-        "reason": "비규제·홍보성 자료"
-      },
-      {
-        "region": "기타",
-        "category": "기타 국가 전기안전",
-        "date": "2026-11-17",
-        "title": "Solar battery installers and designers - Clean Energy Regulator",
+        "date": "2026-11-25",
+        "title": "Regulatory, licensing, policy and legislative updates and public consultations - NSW EPA",
         "reason": "인증·전기전자 관련성 불충분"
       },
       {
         "region": "기타",
         "category": "기타 국가 전기안전",
-        "date": "2026-11-20",
-        "title": "Gas certificates, plates and notices - Business Queensland",
+        "date": "2026-11-27",
+        "title": "Digital Duty of Care law passed - www.infrastructure.gov.au",
         "reason": "인증·전기전자 관련성 불충분"
       },
       {
         "region": "기타",
         "category": "기타 국가 전기안전",
-        "date": "2026-11-16",
-        "title": "Vapes: information for pharmacists - Therapeutic Goods Administration (TGA)",
-        "reason": "비규제·홍보성 자료"
-      },
-      {
-        "region": "기타",
-        "category": "기타 국가 전기안전",
-        "date": "2026-11-19",
-        "title": "Vapes: information for sponsors - Therapeutic Goods Administration (TGA)",
-        "reason": "비규제·홍보성 자료"
-      },
-      {
-        "region": "기타",
-        "category": "기타 국가 전기안전",
-        "date": "2026-11-18",
-        "title": "E-waste to landfill ban in WA - Western Australian Government",
+        "date": "2026-11-25",
+        "title": "Product stewardship scheme for batteries - NSW EPA",
         "reason": "인증·전기전자 관련성 불충분"
       },
       {
         "region": "기타",
         "category": "기타 국가 전기안전",
-        "date": "2026-11-17",
-        "title": "Apply for new in-house electrical licence - Western Australian Government",
+        "date": "2026-11-27",
+        "title": "Building Engineering Registration - Western Australian Government",
         "reason": "인증·전기전자 관련성 불충분"
       },
       {
         "region": "기타",
         "category": "기타 국가 전기안전",
-        "date": "2026-11-18",
-        "title": "Find an accredited marine surveyor - Australian Maritime Safety Authority",
+        "date": "2026-11-25",
+        "title": "Vietnam Fintech and Regtech Playbook - Austrade",
         "reason": "인증·전기전자 관련성 불충분"
       },
       {
         "region": "기타",
         "category": "기타 국가 전기안전",
-        "date": "2026-11-17",
-        "title": "Apply for Electrical contractor's licence - Western Australian Government",
+        "date": "2026-11-26",
+        "title": "Apply for a security firm licence - Business Queensland",
         "reason": "인증·전기전자 관련성 불충분"
       },
       {
         "region": "기타",
         "category": "기타 국가 전기안전",
-        "date": "2026-11-20",
-        "title": "Builders urged to put safety ahead of deadlines as Christmas rush begins - SafeWork SA",
+        "date": "2026-11-23",
+        "title": "Pesticide control orders - NSW EPA",
         "reason": "인증·전기전자 관련성 불충분"
       },
       {
         "region": "기타",
         "category": "기타 국가 전기안전",
-        "date": "2026-11-18",
-        "title": "Quad bike safety to be strengthened - SafeWork SA",
+        "date": "2026-11-26",
+        "title": "What are the responsibilities of a provider - NDIS",
         "reason": "인증·전기전자 관련성 불충분"
       },
       {
         "region": "기타",
         "category": "기타 국가 전기안전",
-        "date": "2026-11-17",
-        "title": "Ceiling insulation discounts - energy.vic.gov.au",
+        "date": "2026-11-23",
+        "title": "Material recovery facility operators - NSW EPA",
         "reason": "인증·전기전자 관련성 불충분"
       },
       {
         "region": "기타",
         "category": "기타 국가 전기안전",
-        "date": "2026-11-20",
-        "title": "Disciplinary and prosecutions media releases – Electrical - Western Australian Government",
+        "date": "2026-11-26",
+        "title": "What are home modifications - NDIS",
         "reason": "인증·전기전자 관련성 불충분"
       },
       {
         "region": "기타",
         "category": "기타 국가 전기안전",
-        "date": "2026-11-19",
-        "title": "Our culture - Australian Maritime Safety Authority",
+        "date": "2026-11-27",
+        "title": "Procurement and tenders - Cairns Regional Council",
         "reason": "인증·전기전자 관련성 불충분"
       },
       {
         "region": "기타",
         "category": "기타 국가 전기안전",
-        "date": "2026-11-20",
-        "title": "Metropolitan offices - LGIRS - Western Australian Government",
+        "date": "2026-11-24",
+        "title": "EPA Customer Service Charter - NSW EPA",
         "reason": "인증·전기전자 관련성 불충분"
       },
       {
         "region": "기타",
         "category": "기타 국가 전기안전",
-        "date": "2026-11-16",
-        "title": "Training Occupation Pathways Dataset - Jobs and Skills Australia",
-        "reason": "비규제·홍보성 자료"
-      },
-      {
-        "region": "기타",
-        "category": "기타 국가 전기안전",
-        "date": "2026-11-17",
-        "title": "Solar installers and designers - Clean Energy Regulator",
+        "date": "2026-11-26",
+        "title": "Business - Sunshine Coast Council",
         "reason": "인증·전기전자 관련성 불충분"
       },
       {
         "region": "기타",
         "category": "기타 국가 전기안전",
-        "date": "2026-11-19",
-        "title": "Transport Operations (Road Use Management—Driver Licensing) Regulation 2021 - Queensland Legislation",
+        "date": "2026-11-26",
+        "title": "Fair Trading online services - Queensland Government",
         "reason": "인증·전기전자 관련성 불충분"
       },
       {
         "region": "기타",
         "category": "기타 국가 전기안전",
-        "date": "2026-11-21",
-        "title": "Certificate of Approval NMI 6/4D/114: Avery 1103 CCC Self-indicating Counter Scale - Department of Industry Science and Resources",
-        "reason": "규격 또는 규제 변경 신호 없음"
-      },
-      {
-        "region": "기타",
-        "category": "기타 국가 전기안전",
-        "date": "2026-11-19",
-        "title": "Apply for provisional tradesperson's licence - Western Australian Government",
+        "date": "2026-11-26",
+        "title": "How to register as a provider - NDIS",
         "reason": "인증·전기전자 관련성 불충분"
       },
       {
         "region": "기타",
         "category": "기타 국가 전기안전",
-        "date": "2026-11-17",
-        "title": "Reforms to electricity network connection and cost recovery arrangements for data centres in NSW - NSW Climate and Energy Action",
-        "reason": "인증·전기전자 관련성 불충분"
-      },
-      {
-        "region": "기타",
-        "category": "기타 국가 전기안전",
-        "date": "2026-11-20",
-        "title": "NHVR recognises the farmers and heavy vehicle operators keeping Australia moving this National Agriculture Day - | NHVR",
-        "reason": "인증·전기전자 관련성 불충분"
-      },
-      {
-        "region": "기타",
-        "category": "기타 국가 전기안전",
-        "date": "2026-11-19",
-        "title": "Winchelsea Group gains insight into new Gnarwarre renewable facility - Country Fire Authority | CFA",
-        "reason": "인증·전기전자 관련성 불충분"
-      },
-      {
-        "region": "기타",
-        "category": "기타 국가 전기안전",
-        "date": "2026-11-17",
-        "title": "Baird Ward by-election enrolments - Knox City Council",
-        "reason": "비규제·홍보성 자료"
-      },
-      {
-        "region": "기타",
-        "category": "기타 국가 전기안전",
-        "date": "2026-11-17",
-        "title": "Builders' registration - Western Australian Government",
-        "reason": "인증·전기전자 관련성 불충분"
-      },
-      {
-        "region": "기타",
-        "category": "기타 국가 전기안전",
-        "date": "2026-11-17",
-        "title": "ADHD care in general practice - Health.vic",
-        "reason": "인증·전기전자 관련성 불충분"
-      },
-      {
-        "region": "기타",
-        "category": "기타 국가 전기안전",
-        "date": "2026-11-19",
-        "title": "Spate of fires in the Mallee a warning to harvesters - Country Fire Authority | CFA",
-        "reason": "인증·전기전자 관련성 불충분"
-      },
-      {
-        "region": "기타",
-        "category": "기타 국가 전기안전",
-        "date": "2026-11-18",
-        "title": "Towing - Western Australian Government",
-        "reason": "인증·전기전자 관련성 불충분"
-      },
-      {
-        "region": "기타",
-        "category": "기타 국가 전기안전",
-        "date": "2026-11-20",
-        "title": "Apprentices - Fair Work Ombudsman",
-        "reason": "인증·전기전자 관련성 불충분"
-      },
-      {
-        "region": "기타",
-        "category": "기타 국가 전기안전",
-        "date": "2026-11-19",
-        "title": "Horizon 2: Expanding our reach (2026–2028) - Department of Home Affairs Website",
-        "reason": "인증·전기전자 관련성 불충분"
-      },
-      {
-        "region": "기타",
-        "category": "기타 국가 전기안전",
-        "date": "2026-11-17",
-        "title": "Hazardous waste - DCCEEW",
-        "reason": "인증·전기전자 관련성 불충분"
-      },
-      {
-        "region": "기타",
-        "category": "기타 국가 전기안전",
-        "date": "2026-11-19",
-        "title": "Find a licensed asbestos removalist or assessor - WorkSafe Tasmania",
-        "reason": "인증·전기전자 관련성 불충분"
-      },
-      {
-        "region": "기타",
-        "category": "기타 국가 전기안전",
-        "date": "2026-11-17",
-        "title": "Bushfire Safety for Workers - Country Fire Authority | CFA",
-        "reason": "인증·전기전자 관련성 불충분"
-      },
-      {
-        "region": "기타",
-        "category": "기타 국가 전기안전",
-        "date": "2026-11-19",
-        "title": "Supply of prescription medicines - NSW Health",
-        "reason": "인증·전기전자 관련성 불충분"
-      },
-      {
-        "region": "기타",
-        "category": "기타 국가 전기안전",
-        "date": "2026-11-22",
-        "title": "Financial advisers register - Moneysmart.gov",
-        "reason": "인증·전기전자 관련성 불충분"
-      },
-      {
-        "region": "기타",
-        "category": "기타 국가 전기안전",
-        "date": "2026-11-17",
-        "title": "Information directory for dairy manufacturers and exporters - DAFF",
-        "reason": "인증·전기전자 관련성 불충분"
-      },
-      {
-        "region": "기타",
-        "category": "기타 국가 전기안전",
-        "date": "2026-11-16",
-        "title": "Training Accreditation Council - Western Australian Government",
-        "reason": "비규제·홍보성 자료"
-      },
-      {
-        "region": "기타",
-        "category": "기타 국가 전기안전",
-        "date": "2026-11-17",
-        "title": "Victorian Pill Testing Service - Health.vic",
-        "reason": "인증·전기전자 관련성 불충분"
-      },
-      {
-        "region": "기타",
-        "category": "기타 국가 전기안전",
-        "date": "2026-11-16",
-        "title": "Department of Planning, Lands and Heritage - Western Australian Government",
-        "reason": "인증·전기전자 관련성 불충분"
-      },
-      {
-        "region": "기타",
-        "category": "기타 국가 전기안전",
-        "date": "2026-11-17",
-        "title": "Bushfire Planning – How to support your clients - Country Fire Authority | CFA",
-        "reason": "인증·전기전자 관련성 불충분"
-      },
-      {
-        "region": "기타",
-        "category": "기타 국가 전기안전",
-        "date": "2026-11-19",
-        "title": "Cyber and Infrastructure Security Centre Website - Critical Infrastructure Security Centre",
-        "reason": "인증·전기전자 관련성 불충분"
-      },
-      {
-        "region": "기타",
-        "category": "기타 국가 전기안전",
-        "date": "2026-11-18",
-        "title": "Rail Signalling - Rail - Western Australian Government",
+        "date": "2026-11-27",
+        "title": "Working with Children Check - Western Australian Government",
         "reason": "인증·전기전자 관련성 불충분"
       },
       {
         "region": "한국",
         "category": "KC",
-        "date": "2026-11-18",
-        "title": "[똑똑한유통] 형지에스콰이아, 중고나라, SK인텔릭스, 토리든, 우아한형...",
+        "date": "2026-11-28",
+        "title": "해외직구 어린이 모자·장갑 9개 부적합…제품명 확인법",
         "reason": "KC: 전기용품 관련성 없음"
       },
       {
         "region": "한국",
         "category": "KC",
-        "date": "2026-11-17",
-        "title": "국표원, 제품안전 유공자 74점 포상…해외직구 확산에 안전관리 강화",
+        "date": "2026-11-27",
+        "title": "어린이 장갑 유해물질 405배·신발 납 70배…알리·테무·아마존 31개 제...",
         "reason": "KC: 전기용품 관련성 없음"
       },
       {
         "region": "한국",
         "category": "KC",
-        "date": "2026-11-17",
-        "title": "[Gov & Now] 산업부, 세계일류상품 기업 79곳 인증…AI·반도체 20개 품목...",
+        "date": "2026-11-26",
+        "title": "[초점]해외직구 겨울 용품 안전관리 비상…어린이 모자· 전기 요 등 31개 ...",
         "reason": "KC: 전기용품 관련성 없음"
+      },
+      {
+        "region": "한국",
+        "category": "KC",
+        "date": "2026-11-26",
+        "title": "中 직구 전기 담요 주의…일부 제품 211도까지 올라",
+        "reason": "KC: 전기용품 관련성 없음"
+      },
+      {
+        "region": "한국",
+        "category": "KC",
+        "date": "2026-11-26",
+        "title": "해외직구 겨울 용품 안전성 조사...유해물질·감전 위험 등 31개 제품 적...",
+        "reason": "KC: 전기용품 관련성 없음"
+      },
+      {
+        "region": "한국",
+        "category": "KC",
+        "date": "2026-11-26",
+        "title": "해외직구 겨울용 섬유제품, 전기 찜질기 등 31개 제품 안 전기 준 부적합",
+        "reason": "KC: 전기용품 관련성 없음"
+      },
+      {
+        "region": "한국",
+        "category": "KC",
+        "date": "2026-11-26",
+        "title": "아이 겨울모자·장갑도 해외직구 주의…유해물질 기준 초과",
+        "reason": "KC: 전기용품 관련성 없음"
+      },
+      {
+        "region": "한국",
+        "category": "KC",
+        "date": "2026-11-26",
+        "title": "해외직구 어린이 장갑서 유해물질 '405배' 검출",
+        "reason": "KC: 전기용품 관련성 없음"
+      },
+      {
+        "region": "한국",
+        "category": "KC",
+        "date": "2026-11-26",
+        "title": "해외직구 모자·장갑 유해물질 잔뜩…국표원, 31개 제품 안 전기 준 '부적...",
+        "reason": "KC: 전기용품 관련성 없음"
+      },
+      {
+        "region": "한국",
+        "category": "KC",
+        "date": "2026-11-26",
+        "title": "유해물질에 화재·감전 위험까지…해외직구 겨울 용품 10개 중 1개 안 전기 ...",
+        "reason": "KC: 전기용품 관련성 없음"
+      },
+      {
+        "region": "한국",
+        "category": "KC",
+        "date": "2026-11-26",
+        "title": "어린이 모자·장갑 등 해외직구 겨울 제품 안 전기 준 부적합",
+        "reason": "KC: 전기용품 관련성 없음"
+      },
+      {
+        "region": "한국",
+        "category": "KC",
+        "date": "2026-11-26",
+        "title": "해외직구 겨울 용품 10개 중 1개 안 전기 준 미달… 전기 찜질기 등 31개 적발",
+        "reason": "KC: 전기용품 관련성 없음"
+      },
+      {
+        "region": "한국",
+        "category": "KC",
+        "date": "2026-11-26",
+        "title": "아동 신발에 기준치 초과 납...해외 직구 31개 제품 적발",
+        "reason": "KC: 전기용품 관련성 없음"
+      },
+      {
+        "region": "한국",
+        "category": "KC",
+        "date": "2026-11-26",
+        "title": "해외직구 어린이용 모자·장갑서 유해물질…31개 제품 유통 차단",
+        "reason": "KC: 전기용품 관련성 없음"
+      },
+      {
+        "region": "한국",
+        "category": "KC",
+        "date": "2026-11-26",
+        "title": "아이 겨울모자·장갑에 유해물질…해외직구 10개 중 1개 안 전기 준 미달",
+        "reason": "KC: 전기용품 관련성 없음"
+      },
+      {
+        "region": "한국",
+        "category": "KC",
+        "date": "2026-11-26",
+        "title": "해외직구 31개 겨울 용품 안 전기 준 부적합…국표원, 국내 유통 차단",
+        "reason": "KC: 전기용품 관련성 없음"
+      },
+      {
+        "region": "한국",
+        "category": "KC",
+        "date": "2026-11-26",
+        "title": "모자·장갑 등 해외직구 겨울용 31개 제품 안 전기 준 부적합",
+        "reason": "KC: 전기용품 관련성 없음"
+      },
+      {
+        "region": "한국",
+        "category": "KC",
+        "date": "2026-11-26",
+        "title": "국표원, '해외직구' 어린이 방한 용품 18개 유통 차단…\"유해성분 기준 ...",
+        "reason": "KC: 전기용품 관련성 없음"
+      },
+      {
+        "region": "한국",
+        "category": "KC",
+        "date": "2026-11-26",
+        "title": "알리익스프레스 아동용 모자서 생식기 발달장애 유발 우려 물질…기준...",
+        "reason": "KC: 전기용품 관련성 없음"
+      },
+      {
+        "region": "한국",
+        "category": "KC",
+        "date": "2026-11-23",
+        "title": "'커닝·몰카' 우려 AI 안경, 해외직구 통관 이달 말부터 강화",
+        "reason": "KC: 국가기술표준원 관련성 없음"
+      },
+      {
+        "region": "한국",
+        "category": "KC",
+        "date": "2026-11-23",
+        "title": "가스 안전 공사 '제6기 가스기술 기준 위원회' 활동 대미 장식",
+        "reason": "KC: 국가기술표준원 관련성 없음"
       },
       {
         "region": "중국",
         "category": "CCC",
-        "date": "2026-11-17",
+        "date": "2026-11-29",
         "title": "电动自行车新规：禁止车电分离，3C认证堵改装漏洞 - 汽车之家",
         "reason": "인증·전기전자 관련성 불충분"
       },
       {
-        "region": "기타",
-        "category": "인도 BIS",
-        "date": "2026-11-21",
-        "title": "NGT seeks responses from Environment Ministry, CPCB, BIS on PFAS contamination in drinking water; issues notice to five bodies - ANI News",
+        "region": "중국",
+        "category": "CCC",
+        "date": "2026-11-27",
+        "title": "电动自行车CCC认证新规落地 西安市场合规新车暂未批量到货 - 华商网",
         "reason": "규격 또는 규제 변경 신호 없음"
       },
       {
-        "region": "기타",
-        "category": "호주 전기안전",
-        "date": "2026-11-19",
-        "title": "Washington Updates Electrical Safety Code and Workplace Accommodation Rules - Occupational Health & Safety",
+        "region": "중국",
+        "category": "CCC",
+        "date": "2026-11-25",
+        "title": "藏在浴室里的安全感，来自箭牌3C硬核认证 - 挖贝网",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "중국",
+        "category": "CCC",
+        "date": "2026-11-26",
+        "title": "一盏灯的安全底线：木林森全品类3C认证背后的“品质账” - Sohu",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "일본",
+        "category": "PSE",
+        "date": "2026-11-26",
+        "title": "無料セミナー「2026年度 電気用品安全法セミナー」開催のご案内 - ASCII.jp",
         "reason": "규격 또는 규제 변경 신호 없음"
+      },
+      {
+        "region": "일본",
+        "category": "PSE",
+        "date": "2026-11-26",
+        "title": "無料セミナー「2026年度 電気用品安全法セミナー」開催のご案内 - PR TIMES",
+        "reason": "규격 또는 규제 변경 신호 없음"
+      },
+      {
+        "region": "일본",
+        "category": "PSE",
+        "date": "2026-11-26",
+        "title": "中国のCCC認証切替期限が12月末に迫る！ISTソフトウェア、強制GB規格・CELの最新動向を解説する無料ウェビナーを12月3日に共催 - Infoseek",
+        "reason": "규격 또는 규제 변경 신호 없음"
+      },
+      {
+        "region": "일본",
+        "category": "PSE",
+        "date": "2026-11-26",
+        "title": "ダークパターン対策協会　NDD認定やガイドラインに基づく企業の自主的な取り組みと法規制改正啓発で被害削減目指す　NDD認定制度開始1年で3社取得　官民の取り組みも加速 - ｄメニューニュース",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "일본",
+        "category": "PSE",
+        "date": "2026-11-26",
+        "title": "無料セミナー「2026年度 電気用品安全法セミナー」開催のご案内 - ASCII.jp",
+        "reason": "규격 또는 규제 변경 신호 없음"
+      },
+      {
+        "region": "국제",
+        "category": "ISO",
+        "date": "2026-11-29",
+        "title": "Bangladesh invited to submit tea varieties for ISO review - The Financial Express",
+        "reason": "인증·전기전자 관련성 불충분"
       }
     ],
     "certificationPublishedByRegion": {
