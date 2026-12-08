@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - 'app/**'
+      - 'scripts/**'
       - 'data/**'
       - 'package.json'
       - '.github/workflows/site-build.yml'
@@ -20,4 +21,5 @@ jobs:
         with:
           node-version: '22'
       - run: npm install --no-audit --no-fund
+      - run: node --check scripts/update.mjs && node --check scripts/market-coverage.mjs && node --check scripts/regulatory-filter.mjs
       - run: npm run build
