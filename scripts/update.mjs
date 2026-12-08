@@ -229,7 +229,13 @@ function certificationRejectReason(item){
  return regulatoryRejectReason(item);
 }
 const rejected=results.map(item=>({item,reason:certificationRejectReason(item)})).filter(entry=>entry.reason);
-const items=[...new Map(results.filter(item=>!certificationRejectReason(item)).sort((a,b)=>rank(a.sourceType)-rank(b.sourceType)).map(item=>[item.id,item])).values()].sort((a,b)=>b.date.localeCompare(a.date));
+const approved=results.filter(item=>!certificationRejectReason(item));
+function dedupKey(item){
+ const t=String(item.title||"").toLowerCase();
+ if(item.category.includes("BIS")&&/120/.test(t)&&/appliance|electrical|가전|전기/.test(t))return "IN-BIS-120-appliances-"+item.date;
+ return item.id;
+}
+const items=[...new Map(approved.sort((a,b)=>rank(a.sourceType)-rank(b.sourceType)).map(item=>[dedupKey(item),item])).values()].sort((a,b)=>b.date.localeCompare(a.date));
 // An empty weekly issue is valid when source checks succeed.
 async function translate(value){
  if(!value||/[가-힣]/.test(value))return value;
