@@ -1,0 +1,42 @@
+name: Refresh Dec 7 issue with global certification coverage
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/refresh-2026-12-07-global.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: weekly-certification-publish
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+      - name: Collect the Dec 7 issue using full global market search
+        env:
+          NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
+          NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
+        run: node scripts/update.mjs --issue-date 2026-12-07 --start 2026-11-30 --end 2026-12-06 --cert-only
+      - name: Validate period, FCM preservation, and market statistics
+        run: |
+          node --input-type=module -e 'import fs from "node:fs"; const d=JSON.parse(fs.readFileSync("data/latest.json","utf8"));const old=JSON.parse(fs.readFileSync("data/archive/2026-12-07.json","utf8"));if(d.periodStart!=="2026-11-30"||d.periodEnd!=="2026-12-06"||!d.collection.marketStats)process.exit(1); console.log(JSON.stringify({items:d.items.length, fcm:d.fcmItems.length, coverage:d.collection.coverageSummary, searches:Object.values(d.collection.regionStats).reduce((a,x)=>a+x.returned,0)}));'
+      - name: Commit and publish refreshed current issue
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/latest.json data/archive/2026-12-07.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'data: refresh 2026-12-07 issue with global certification search'
+            git fetch origin main
+            git rebase origin/main
+            git push origin HEAD:main
+          fi
