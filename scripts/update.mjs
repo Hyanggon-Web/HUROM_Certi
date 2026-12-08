@@ -1,5 +1,6 @@
 import {regulatoryRejectReason} from "./regulatory-filter.mjs";
 import {crawlOfficial} from "./crawl-official.mjs";
+import {expandedMarketSources,electricalFocusSources} from "./market-coverage.mjs";
 import fs from "node:fs/promises";
 import crypto from "node:crypto";
 import Parser from "rss-parser";
@@ -67,7 +68,7 @@ const fcmSources=[
  {region:"일본",category:"식품용 기구·용기·포장",q:'食品用器具 容器包装 改正'},
  {region:"국제",category:"FCM 국제",q:'"food contact" regulation migration limit'}
 ];
-const sources=[
+const coreSources=[
  {region:"미국",category:"UL",q:'"UL standard" revision'},
  {region:"미국",category:"UL",q:'"UL 60335" amendment'},
  {region:"미국",category:"UL",q:'"UL 4200A" update'},
@@ -97,6 +98,7 @@ const sources=[
  {region:"기타",category:"호주 전기안전",q:'Australia electrical equipment safety standard update'},
  {region:"기타",category:"멕시코 NOM",q:'Mexico NOM electrical safety revision'}
 ];
+const sources=[...coreSources,...electricalFocusSources,...expandedMarketSources];
 const officialSources=[
  {region:"미국",category:"UL",domain:"ulse.org",q:"UL standard revision publication"},
  {region:"미국",category:"UL",domain:"ul.com",q:"UL standards safety certification update"},
@@ -120,6 +122,8 @@ const officialSources=[
 const nextDay=new Date(Date.parse(end+"T00:00:00Z")+86400000).toISOString().slice(0,10);
 const fallbackStart=new Date(Date.parse(start+"T00:00:00Z")-21*86400000).toISOString().slice(0,10);
 const regionStats=Object.fromEntries(["미국","EU","한국","중국","일본","국제","기타"].map(r=>[r,{queries:0,returned:0,accepted:0,errors:[]}]));
+const marketStats={};
+function recordMarket(source,returned,error){const k=source.market||source.region;const record=marketStats[k]||{area:source.area||source.region,region:source.region,market:k,queries:0,returned:0,errors:[]};record.queries++;record.returned+=returned;if(error)record.errors.push(error);marketStats[k]=record;}
 const fallbackQueries={
  "미국":'"UL Solutions" certification OR "UL standard" safety',
  "EU":'"CE marking" OR "EMC Directive" OR "Ecodesign" OR "RoHS" electrical',
@@ -144,6 +148,7 @@ for(const source of [...(certOnly?[]:fcmSources.map(x=>({...x,fcm:true}))),...of
   if(source.fcm){fcmStats.queries++;fcmStats.returned+=feed.items.length}
   regionStats[source.region].queries++;
   regionStats[source.region].returned+=feed.items.length;
+  if(!source.fcm)recordMarket(source,feed.items.length,null);
   for(const entry of feed.items){
    const title=String(entry.title||"").trim();
    if(!source.fcm&&!relevant.test(title)&&!source.officialSearch&&!(source.region==="한국"&&source.category==="KC"))continue;
@@ -156,10 +161,10 @@ for(const source of [...(certOnly?[]:fcmSources.map(x=>({...x,fcm:true}))),...of
    const snippet=String(entry.contentSnippet||entry.content||"").replace(/<[^>]+>/g," ").replace(/\s+/g," ").trim();
    const id=crypto.createHash("sha256").update(title.toLowerCase()).digest("hex").slice(0,16);
    if(source.fcm)fcmStats.candidates++;
-   (source.fcm?fcmResults:results).push({id,title,summary:snippet.slice(0,850)||title,region:source.region,category:source.category,date:day,url:link,source:entry.creator||entry.source?.title||"Google News RSS",sourceType:source.officialSearch?"official-site-search":source.region==="한국"?"naver-news-search":"news-search",verification:"검색 결과 — 공식 원문 확인 필요"});
+   (source.fcm?fcmResults:results).push({id,title,summary:snippet.slice(0,850)||title,region:source.region,market:source.market||source.region,area:source.area||source.region,category:source.category,date:day,url:link,source:entry.creator||entry.source?.title||"Google News RSS",sourceType:source.officialSearch?"official-site-search":source.region==="한국"?"naver-news-search":"news-search",verification:"검색 결과 — 공식 원문 확인 필요"});
    regionStats[source.region].accepted++;
   }
- }catch(e){if(source.fcm)fcmStats.errors.push(source.category+": "+e.message);failures.push(source.region+"/"+source.category+": "+e.message);regionStats[source.region].errors.push(source.category+": "+e.message);console.error("Feed failure:",source.category,e.message)}
+ }catch(e){if(source.fcm)fcmStats.errors.push(source.category+": "+e.message);else recordMarket(source,0,e.message);failures.push(source.region+"/"+source.category+": "+e.message);regionStats[source.region].errors.push(source.category+": "+e.message);console.error("Feed failure:",source.category,e.message)}
 }
 if(success===0&&!direct.status.some(s=>s.checked))throw Error("All sources failed. Existing issue preserved.");
 // Retry regions with no accepted items using broader search terms, retaining the issue date window.
@@ -211,7 +216,7 @@ fcmStats.accepted=fcmItems.length;
 const rank=t=>t==="official-direct"?3:t==="official-site-search"?2:1;
 // Korean KC retains its agency + electrical-appliance + change three-stage filter.
 const kcAgency=/국가기술표준원|기술표준원/i;
-const kcProduct=/전기\\s*용품/i;
+const kcProduct=/전기\s*용품/i;
 const kcChange=/개정|제정|폐지|고시|공고|시행|변경|행정예고|입법예고/i;
 function certificationRejectReason(item){
  const content=String(item.title||"")+" "+String(item.summary||"");
@@ -247,7 +252,7 @@ let preservedFCM=null;
 if(certOnly){
  try{preservedFCM=JSON.parse(await fs.readFile("data/archive/"+issueDate+".json","utf8"))}catch{}
 }
-const output={generatedAt:new Date(issueDate+"T08:00:00+09:00").toISOString(),periodStart:start,periodEnd:end,items,fcmItems:certOnly?(preservedFCM?.fcmItems||[]):fcmItems,collection:{fcmStats:certOnly?(preservedFCM?.collection?.fcmStats||fcmStats):fcmStats,source:"Official direct HTML crawl + NAVER API HUB (Korea) + Google News RSS (other regions)",successfulQueries:success,totalQueries:sources.length+officialSources.length,regionStats,regionStatus,officialCrawl:direct.status,filteredOut:results.length-items.length,certificationRejected:rejected.map(({item,reason})=>({region:item.region,category:item.category,date:item.date,title:item.title,reason})).slice(0,300),certificationPublishedByRegion:Object.fromEntries(coveredRegions.map(region=>[region,items.filter(item=>item.region===region).length])),failures}};
+const output={generatedAt:new Date(issueDate+"T08:00:00+09:00").toISOString(),periodStart:start,periodEnd:end,items,fcmItems:certOnly?(preservedFCM?.fcmItems||[]):fcmItems,collection:{fcmStats:certOnly?(preservedFCM?.collection?.fcmStats||fcmStats):fcmStats,source:"Official direct HTML crawl + NAVER API HUB (Korea) + Google News RSS (other regions)",successfulQueries:success,totalQueries:sources.length+officialSources.length,regionStats,regionStatus,marketStats,coverageSummary:{targetMarkets:new Set(sources.map(x=>x.market||x.region)).size,queriedMarkets:Object.values(marketStats).filter(x=>x.queries>0&&x.queries>x.errors.length).length,failedMarkets:Object.values(marketStats).filter(x=>x.queries===x.errors.length).length,unqueriedMarkets:[...new Set(sources.map(x=>x.market||x.region))].filter(m=>!marketStats[m])},officialCrawl:direct.status,filteredOut:results.length-items.length,certificationRejected:rejected.map(({item,reason})=>({region:item.region,category:item.category,date:item.date,title:item.title,reason})).slice(0,300),certificationPublishedByRegion:Object.fromEntries(coveredRegions.map(region=>[region,items.filter(item=>item.region===region).length])),failures}};
 await fs.mkdir("data/archive",{recursive:true});
 await fs.writeFile("data/archive/"+issueDate+".json",JSON.stringify(output,null,2)+"\n");
 if(!archiveOnly)await fs.writeFile("data/latest.json",JSON.stringify(output,null,2)+"\n");
