@@ -133,7 +133,7 @@ const fallbackQueries={
  "국제":'"IEC standard" OR "IECEE" OR "ISO standard" electrical',
  "기타":'"BIS certification" OR "SNI certification" OR "electrical safety certification"'
 };
-const relevant=/電気用品|技術基準|改正|施行|强制性|认证|认监委|电器|安全标准|修订|实施规则|\bUL\b|\bCE\b|\bEMC\b|\bErP\b|\bRoHS\b|\bKC\b|\bCCC\b|\bCNCA\b|\bPSE\b|\bIEC\b|\bISO\b|\bIECEE\b|\bBIS\b|\bSNI\b|\bCR mark\b|\bICC\b|\bPS mark\b|electrical safety|product safety|conformity|certification|ecodesign|전기안전|안전인증|전기용품|안전기준/i;
+const relevant=/電気用品|技術基準|改正|施行|强制性|认证|认监委|电器|安全标准|修订|实施规则|\bUL\b|\bCE\b|\bEMC\b|\bErP\b|\bRoHS\b|\bKC\b|\bCCC\b|\bCNCA\b|\bPSE\b|\bIEC\b|\bISO\b|\bIECEE\b|\bBIS\b|\bSNI\b|\bCR mark\b|\bICC\b|\bPS mark\b|\bFCC\b|\bNRTL\b|\bLVD\b|\bBSMI\b|\bCNS\b|\bISED\b|\bSIRIM\b|\bTISI\b|\bQCVN\b|\bBEE\b|\bGSO\b|\bSASO\b|\bSABER\b|\bEAC\b|\bGEMS\b|\bNOM\b|\bWEEE\b|\bREACH\b|\bPOPs\b|\bCISPR\b|electrical safety|product safety|conformity|certification|ecodesign|전기안전|안전인증|전기용품|안전기준/i;
 const direct=await crawlOfficial(start,end);
 const results=[...direct.items];
 const fcmResults=[];const fcmStats={queries:0,returned:0,candidates:0,accepted:0,errors:[]};const failures=[];let success=0;
@@ -151,7 +151,7 @@ for(const source of [...(certOnly?[]:fcmSources.map(x=>({...x,fcm:true}))),...of
   if(!source.fcm)recordMarket(source,feed.items.length,null);
   for(const entry of feed.items){
    const title=String(entry.title||"").trim();
-   if(!source.fcm&&!relevant.test(title)&&!source.officialSearch&&!(source.region==="한국"&&source.category==="KC"))continue;
+   // Defer keyword screening until the summary is available: titles alone miss official amendment details.
    const rawDate=entry.isoDate||entry.pubDate;
    if(!rawDate||Number.isNaN(Date.parse(rawDate)))continue;
    const day=new Date(rawDate).toISOString().slice(0,10);
@@ -159,6 +159,7 @@ for(const source of [...(certOnly?[]:fcmSources.map(x=>({...x,fcm:true}))),...of
    const link=String(entry.link||"");
    if(!/^https:\/\//.test(link))continue;
    const snippet=String(entry.contentSnippet||entry.content||"").replace(/<[^>]+>/g," ").replace(/\s+/g," ").trim();
+   if(!source.fcm&&!relevant.test(title+" "+snippet)&&!source.officialSearch&&!(source.region==="한국"&&source.category==="KC"))continue;
    const id=crypto.createHash("sha256").update(title.toLowerCase()).digest("hex").slice(0,16);
    if(source.fcm)fcmStats.candidates++;
    (source.fcm?fcmResults:results).push({id,title,summary:snippet.slice(0,850)||title,region:source.region,market:source.market||source.region,area:source.area||source.region,category:source.category,date:day,url:link,source:entry.creator||entry.source?.title||"Google News RSS",sourceType:source.officialSearch?"official-site-search":source.region==="한국"?"naver-news-search":"news-search",verification:"검색 결과 — 공식 원문 확인 필요"});
