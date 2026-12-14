@@ -1,0 +1,1534 @@
+{
+  "generatedAt": "2026-12-13T23:00:00.000Z",
+  "periodStart": "2026-12-07",
+  "periodEnd": "2026-12-13",
+  "items": [
+    {
+      "id": "a04eac570f53d870",
+      "title": "国家认监委发布一CCC认证新规 - ThePaper.cn",
+      "summary": "国家认监委发布一CCC认证新规 ThePaper.cn",
+      "region": "중국",
+      "market": "중국",
+      "area": "중국",
+      "category": "CNCA",
+      "date": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9nMGVDRDFzZFFIWllnRU9LSGJNRUlEWHBNendjLWMtZWFMRjM2YmN6WDBNTHM4bHVEU3I4Vzg4ekhEdktNZFBIMUowTnVaNy14Rnc4Y0J0Z0tFWTFxU3lXTw?oc=5",
+      "source": "Google News RSS",
+      "sourceType": "news-search",
+      "verification": "검색 결과 — 공식 원문 확인 필요",
+      "titleKo": "국가인증인정국(National Certification and Accreditation Administration)은 CCC 인증에 관한 새로운 규정을 발표했습니다. - ThePaper.cn",
+      "summaryKo": "국가 인증 및 인증 관리국(National Certification and Accreditation Administration), CCC 인증에 대한 새로운 규정 발표 ThePaper.cn"
+    }
+  ],
+  "fcmItems": [],
+  "collection": {
+    "fcmStats": {
+      "queries": 10,
+      "returned": 405,
+      "candidates": 6,
+      "accepted": 0,
+      "errors": [],
+      "rejected": [
+        {
+          "title": "Chemical contaminants in food: New study confirms health risks - Le Monde.fr",
+          "region": "EU",
+          "date": "2026-12-08",
+          "reason": "FCM subject not matched"
+        },
+        {
+          "title": "Packaging for berries is moving towards more efficient formats and food-grade recycled materials - Blueberries Consulting",
+          "region": "EU",
+          "date": "2026-12-08",
+          "reason": "FCM subject not matched"
+        },
+        {
+          "title": "생수, 베란다에 보관하지 마세요… 겨울엔 ‘이곳’으로 꼭 옮기세요 [...",
+          "region": "한국",
+          "date": "2026-12-12",
+          "reason": "한국 2단계: 식품 및 용기/포장 조건 불일치"
+        },
+        {
+          "title": "108K-Person Study Links Food Processing Chemicals To 3 Major Diseases - MindBodyGreen",
+          "region": "국제",
+          "date": "2026-12-08",
+          "reason": "FCM subject not matched"
+        },
+        {
+          "title": "China CFSA Collect Public Consultation Open for 4 New Food Ingredients Including Malania Oleifera Oil and Vicatia Thibetica Polysaccharide - CIRS Group",
+          "region": "국제",
+          "date": "2026-12-11",
+          "reason": "FCM subject not matched"
+        },
+        {
+          "title": "UV Coatings Market To 2035: Packaging Sustainability and Fast Curing Drive Forward Growth - News and Statistics - IndexBox",
+          "region": "국제",
+          "date": "2026-12-11",
+          "reason": "FCM subject not matched"
+        }
+      ]
+    },
+    "source": "Official direct HTML crawl + NAVER API HUB (Korea) + Google News RSS (other regions)",
+    "successfulQueries": 125,
+    "totalQueries": 116,
+    "regionStats": {
+      "미국": {
+        "queries": 7,
+        "returned": 8,
+        "accepted": 6,
+        "errors": [
+          "UL: Status code 429"
+        ]
+      },
+      "EU": {
+        "queries": 13,
+        "returned": 13,
+        "accepted": 8,
+        "errors": []
+      },
+      "한국": {
+        "queries": 10,
+        "returned": 800,
+        "accepted": 4,
+        "errors": []
+      },
+      "중국": {
+        "queries": 8,
+        "returned": 41,
+        "accepted": 14,
+        "errors": []
+      },
+      "일본": {
+        "queries": 5,
+        "returned": 4,
+        "accepted": 3,
+        "errors": []
+      },
+      "국제": {
+        "queries": 11,
+        "returned": 7,
+        "accepted": 4,
+        "errors": []
+      },
+      "기타": {
+        "queries": 71,
+        "returned": 124,
+        "accepted": 66,
+        "errors": []
+      }
+    },
+    "regionStatus": {
+      "미국": {
+        "count": 0,
+        "status": "해당 기간 검색 결과 없음 또는 확인 불가",
+        "queries": 7,
+        "returned": 8,
+        "errors": [
+          "UL: Status code 429"
+        ]
+      },
+      "EU": {
+        "count": 0,
+        "status": "해당 기간 검색 결과 없음 또는 확인 불가",
+        "queries": 13,
+        "returned": 13,
+        "errors": []
+      },
+      "한국": {
+        "count": 0,
+        "status": "해당 기간 검색 결과 없음 또는 확인 불가",
+        "queries": 10,
+        "returned": 800,
+        "errors": []
+      },
+      "중국": {
+        "count": 1,
+        "status": "수집됨",
+        "queries": 8,
+        "returned": 41,
+        "errors": []
+      },
+      "일본": {
+        "count": 0,
+        "status": "해당 기간 검색 결과 없음 또는 확인 불가",
+        "queries": 5,
+        "returned": 4,
+        "errors": []
+      },
+      "국제": {
+        "count": 0,
+        "status": "해당 기간 검색 결과 없음 또는 확인 불가",
+        "queries": 11,
+        "returned": 7,
+        "errors": []
+      },
+      "기타": {
+        "count": 0,
+        "status": "해당 기간 검색 결과 없음 또는 확인 불가",
+        "queries": 71,
+        "returned": 124,
+        "errors": []
+      }
+    },
+    "marketStats": {
+      "미국": {
+        "area": "미국",
+        "region": "미국",
+        "market": "미국",
+        "queries": 7,
+        "returned": 8,
+        "errors": [
+          "Status code 429"
+        ]
+      },
+      "EU": {
+        "area": "EU",
+        "region": "EU",
+        "market": "EU",
+        "queries": 11,
+        "returned": 11,
+        "errors": []
+      },
+      "한국": {
+        "area": "한국",
+        "region": "한국",
+        "market": "한국",
+        "queries": 6,
+        "returned": 400,
+        "errors": []
+      },
+      "중국": {
+        "area": "중국",
+        "region": "중국",
+        "market": "중국",
+        "queries": 7,
+        "returned": 41,
+        "errors": []
+      },
+      "일본": {
+        "area": "일본",
+        "region": "일본",
+        "market": "일본",
+        "queries": 4,
+        "returned": 4,
+        "errors": []
+      },
+      "국제": {
+        "area": "국제",
+        "region": "국제",
+        "market": "국제",
+        "queries": 7,
+        "returned": 2,
+        "errors": []
+      },
+      "기타": {
+        "area": "기타",
+        "region": "기타",
+        "market": "기타",
+        "queries": 13,
+        "returned": 120,
+        "errors": []
+      },
+      "IEC": {
+        "area": "국제표준·상호인정",
+        "region": "국제",
+        "market": "IEC",
+        "queries": 2,
+        "returned": 2,
+        "errors": []
+      },
+      "대만": {
+        "area": "동아시아",
+        "region": "기타",
+        "market": "대만",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "홍콩": {
+        "area": "동아시아",
+        "region": "기타",
+        "market": "홍콩",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "마카오": {
+        "area": "동아시아",
+        "region": "기타",
+        "market": "마카오",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "몽골": {
+        "area": "동아시아",
+        "region": "기타",
+        "market": "몽골",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "북한": {
+        "area": "동아시아",
+        "region": "기타",
+        "market": "북한",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "캐나다": {
+        "area": "북미",
+        "region": "기타",
+        "market": "캐나다",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "영국": {
+        "area": "유럽",
+        "region": "기타",
+        "market": "영국",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "스위스": {
+        "area": "유럽",
+        "region": "기타",
+        "market": "스위스",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "튀르키예": {
+        "area": "유럽",
+        "region": "기타",
+        "market": "튀르키예",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "필리핀": {
+        "area": "동남아시아",
+        "region": "기타",
+        "market": "필리핀",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "싱가포르": {
+        "area": "동남아시아",
+        "region": "기타",
+        "market": "싱가포르",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "말레이시아": {
+        "area": "동남아시아",
+        "region": "기타",
+        "market": "말레이시아",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "태국": {
+        "area": "동남아시아",
+        "region": "기타",
+        "market": "태국",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "인도네시아": {
+        "area": "동남아시아",
+        "region": "기타",
+        "market": "인도네시아",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "베트남": {
+        "area": "동남아시아",
+        "region": "기타",
+        "market": "베트남",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "브루나이": {
+        "area": "동남아시아",
+        "region": "기타",
+        "market": "브루나이",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "캄보디아": {
+        "area": "동남아시아",
+        "region": "기타",
+        "market": "캄보디아",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "라오스": {
+        "area": "동남아시아",
+        "region": "기타",
+        "market": "라오스",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "미얀마": {
+        "area": "동남아시아",
+        "region": "기타",
+        "market": "미얀마",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "동티모르": {
+        "area": "동남아시아",
+        "region": "기타",
+        "market": "동티모르",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "인도": {
+        "area": "남아시아",
+        "region": "기타",
+        "market": "인도",
+        "queries": 1,
+        "returned": 1,
+        "errors": []
+      },
+      "방글라데시": {
+        "area": "남아시아",
+        "region": "기타",
+        "market": "방글라데시",
+        "queries": 1,
+        "returned": 1,
+        "errors": []
+      },
+      "파키스탄": {
+        "area": "남아시아",
+        "region": "기타",
+        "market": "파키스탄",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "스리랑카": {
+        "area": "남아시아",
+        "region": "기타",
+        "market": "스리랑카",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "네팔": {
+        "area": "남아시아",
+        "region": "기타",
+        "market": "네팔",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "부탄": {
+        "area": "남아시아",
+        "region": "기타",
+        "market": "부탄",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "몰디브": {
+        "area": "남아시아",
+        "region": "기타",
+        "market": "몰디브",
+        "queries": 1,
+        "returned": 1,
+        "errors": []
+      },
+      "아프가니스탄": {
+        "area": "남아시아",
+        "region": "기타",
+        "market": "아프가니스탄",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "호주": {
+        "area": "오세아니아",
+        "region": "기타",
+        "market": "호주",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "뉴질랜드": {
+        "area": "오세아니아",
+        "region": "기타",
+        "market": "뉴질랜드",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "기타 태평양": {
+        "area": "오세아니아",
+        "region": "기타",
+        "market": "기타 태평양",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "멕시코": {
+        "area": "중남미·카리브",
+        "region": "기타",
+        "market": "멕시코",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "브라질": {
+        "area": "중남미·카리브",
+        "region": "기타",
+        "market": "브라질",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "아르헨티나": {
+        "area": "중남미·카리브",
+        "region": "기타",
+        "market": "아르헨티나",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "칠레": {
+        "area": "중남미·카리브",
+        "region": "기타",
+        "market": "칠레",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "콜롬비아": {
+        "area": "중남미·카리브",
+        "region": "기타",
+        "market": "콜롬비아",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "페루": {
+        "area": "중남미·카리브",
+        "region": "기타",
+        "market": "페루",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "에콰도르": {
+        "area": "중남미·카리브",
+        "region": "기타",
+        "market": "에콰도르",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "GCC": {
+        "area": "중동·GCC",
+        "region": "기타",
+        "market": "GCC",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "사우디아라비아": {
+        "area": "중동·GCC",
+        "region": "기타",
+        "market": "사우디아라비아",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "UAE": {
+        "area": "중동·GCC",
+        "region": "기타",
+        "market": "UAE",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "이스라엘": {
+        "area": "중동·GCC",
+        "region": "기타",
+        "market": "이스라엘",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "이란": {
+        "area": "중동·GCC",
+        "region": "기타",
+        "market": "이란",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "이라크": {
+        "area": "중동·GCC",
+        "region": "기타",
+        "market": "이라크",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "요르단": {
+        "area": "중동·GCC",
+        "region": "기타",
+        "market": "요르단",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "레바논": {
+        "area": "중동·GCC",
+        "region": "기타",
+        "market": "레바논",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "예멘": {
+        "area": "중동·GCC",
+        "region": "기타",
+        "market": "예멘",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "EAEU": {
+        "area": "EAEU·중앙아시아",
+        "region": "기타",
+        "market": "EAEU",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "우크라이나": {
+        "area": "EAEU·중앙아시아",
+        "region": "기타",
+        "market": "우크라이나",
+        "queries": 1,
+        "returned": 1,
+        "errors": []
+      },
+      "몰도바": {
+        "area": "EAEU·중앙아시아",
+        "region": "기타",
+        "market": "몰도바",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "조지아": {
+        "area": "EAEU·중앙아시아",
+        "region": "기타",
+        "market": "조지아",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "아제르바이잔": {
+        "area": "EAEU·중앙아시아",
+        "region": "기타",
+        "market": "아제르바이잔",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "우즈베키스탄": {
+        "area": "EAEU·중앙아시아",
+        "region": "기타",
+        "market": "우즈베키스탄",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "남아공": {
+        "area": "아프리카",
+        "region": "기타",
+        "market": "남아공",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "케냐": {
+        "area": "아프리카",
+        "region": "기타",
+        "market": "케냐",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "나이지리아": {
+        "area": "아프리카",
+        "region": "기타",
+        "market": "나이지리아",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "이집트": {
+        "area": "아프리카",
+        "region": "기타",
+        "market": "이집트",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "모로코": {
+        "area": "아프리카",
+        "region": "기타",
+        "market": "모로코",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      },
+      "WTO ePing": {
+        "area": "국제표준·상호인정",
+        "region": "국제",
+        "market": "WTO ePing",
+        "queries": 1,
+        "returned": 0,
+        "errors": []
+      }
+    },
+    "coverageSummary": {
+      "targetMarkets": 67,
+      "queriedMarkets": 67,
+      "failedMarkets": 0,
+      "unqueriedMarkets": []
+    },
+    "officialCrawl": [
+      {
+        "region": "미국",
+        "name": "UL Standards & Engagement",
+        "url": "https://ulse.org/",
+        "checked": true,
+        "accepted": 0,
+        "error": null
+      },
+      {
+        "region": "EU",
+        "name": "European Commission",
+        "url": "https://single-market-economy.ec.europa.eu/",
+        "checked": true,
+        "accepted": 0,
+        "error": null
+      },
+      {
+        "region": "EU",
+        "name": "EUR-Lex",
+        "url": "https://eur-lex.europa.eu/",
+        "checked": true,
+        "accepted": 0,
+        "error": null
+      },
+      {
+        "region": "한국",
+        "name": "국가기술표준원 고시·공고",
+        "url": "https://www.kats.go.kr/content.do?cmsid=239",
+        "checked": false,
+        "accepted": 0,
+        "error": "The operation was aborted due to timeout"
+      },
+      {
+        "region": "중국",
+        "name": "CNCA",
+        "url": "https://www.cnca.gov.cn/",
+        "checked": true,
+        "accepted": 0,
+        "error": null
+      },
+      {
+        "region": "중국",
+        "name": "SAMR",
+        "url": "https://www.samr.gov.cn/",
+        "checked": false,
+        "accepted": 0,
+        "error": "fetch failed"
+      },
+      {
+        "region": "일본",
+        "name": "METI",
+        "url": "https://www.meti.go.jp/",
+        "checked": false,
+        "accepted": 0,
+        "error": "HTTP 403"
+      },
+      {
+        "region": "국제",
+        "name": "IEC",
+        "url": "https://www.iec.ch/",
+        "checked": false,
+        "accepted": 0,
+        "error": "HTTP 403"
+      },
+      {
+        "region": "국제",
+        "name": "ISO",
+        "url": "https://www.iso.org/",
+        "checked": false,
+        "accepted": 0,
+        "error": "HTTP 403"
+      },
+      {
+        "region": "국제",
+        "name": "IECEE",
+        "url": "https://www.iecee.org/",
+        "checked": false,
+        "accepted": 0,
+        "error": "HTTP 403"
+      },
+      {
+        "region": "기타",
+        "name": "BIS",
+        "url": "https://www.bis.gov.in/",
+        "checked": false,
+        "accepted": 0,
+        "error": "The operation was aborted due to timeout"
+      },
+      {
+        "region": "기타",
+        "name": "BSN",
+        "url": "https://www.bsn.go.id/",
+        "checked": false,
+        "accepted": 0,
+        "error": "The operation was aborted due to timeout"
+      },
+      {
+        "region": "기타",
+        "name": "MOST",
+        "url": "https://most.gov.vn/",
+        "checked": false,
+        "accepted": 0,
+        "error": "fetch failed"
+      },
+      {
+        "region": "기타",
+        "name": "DTI",
+        "url": "https://www.dti.gov.ph/",
+        "checked": true,
+        "accepted": 0,
+        "error": null
+      }
+    ],
+    "filteredOut": 98,
+    "certificationRejected": [
+      {
+        "region": "미국",
+        "category": "UL",
+        "date": "2026-12-11",
+        "title": "November-December 2026 - UL Solutions",
+        "reason": "규격 또는 규제 변경 신호 없음"
+      },
+      {
+        "region": "미국",
+        "category": "UL",
+        "date": "2026-12-09",
+        "title": "Bidirectional Power Transfer: Safety and Grid Compliance - UL Solutions",
+        "reason": "규격 또는 규제 변경 신호 없음"
+      },
+      {
+        "region": "미국",
+        "category": "UL",
+        "date": "2026-12-10",
+        "title": "Electronics Development for Battery Test Systems and Battery Management Systems - UL Solutions",
+        "reason": "규격 또는 규제 변경 신호 없음"
+      },
+      {
+        "region": "미국",
+        "category": "UL",
+        "date": "2026-12-09",
+        "title": "Turning Inspection Data into Action - UL Solutions",
+        "reason": "규격 또는 규제 변경 신호 없음"
+      },
+      {
+        "region": "EU",
+        "category": "CE·EMC·ErP·RoHS",
+        "date": "2026-12-10",
+        "title": "Brussels, 10.12.2026 COM(2026) 1184 final 2026/0390 (COD) Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNC - single-market-economy.ec.europa.eu",
+        "reason": "규격 또는 규제 변경 신호 없음"
+      },
+      {
+        "region": "EU",
+        "category": "CE·EMC·ErP·RoHS",
+        "date": "2026-12-12",
+        "title": "Health at a Glance: Europe 2026 - health.ec.europa.eu",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "EU",
+        "category": "CE·EMC·ErP·RoHS",
+        "date": "2026-12-11",
+        "title": "beautiful | sustainable | together - JRC Publications",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "EU",
+        "category": "CE·EMC·ErP·RoHS",
+        "date": "2026-12-09",
+        "title": "Understand roles and responsibilities under the EU Deforestation Regulation - green-forum.ec.europa.eu",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "EU",
+        "category": "CE·EMC·ErP·RoHS",
+        "date": "2026-12-08",
+        "title": "CAP Strategic Plans - agriculture.ec.europa.eu",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "일본",
+        "category": "PSE",
+        "date": "2026-12-11",
+        "title": "改正電気事業法の制度設計について - 経済産業省",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "일본",
+        "category": "PSE",
+        "date": "2026-12-11",
+        "title": "環境変化を踏まえた対応方針と具体的論点について - 経済産業省",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "일본",
+        "category": "PSE",
+        "date": "2026-12-10",
+        "title": "【兵庫発】「金属加工の駆け込み寺」、どんな部品も再現。技術と連携で中小企業は強くなれる - 経済産業省 METI Journal ONLINE",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-08",
+        "title": "Equipment safety fee schedule - Energy Safe Victoria",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-11",
+        "title": "Working on or near energised equipment: are you managing the risk? - WorkSafe.qld.gov",
+        "reason": "규격 또는 규제 변경 신호 없음"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-11",
+        "title": "December 2026 - WorkSafe.qld.gov",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-10",
+        "title": "Department of Local Government, Industry Regulation and Safety - Western Australian Government",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-09",
+        "title": "Completion of apprenticeship - Western Australian Government",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-09",
+        "title": "Interstate and International workers - Western Australian Government",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-09",
+        "title": "Contact information - LGIRS - Western Australian Government",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-11",
+        "title": "Solar batteries - Clean Energy Regulator",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-09",
+        "title": "Unsecured fishing equipment traps crew member’s hand - Australian Maritime Safety Authority",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-08",
+        "title": "Heat stress first aid requirements - WorkSafe.qld.gov",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-07",
+        "title": "Developing a heat management plan - WorkSafe.qld.gov",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-07",
+        "title": "Work health and safety legislative requirements - WorkSafe.qld.gov",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-09",
+        "title": "Register of Online Safety Codes and Standards - eSafety Commissioner",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-13",
+        "title": "Keep your Christmas merry, bright and electrically safe - Energy Safe Victoria",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-07",
+        "title": "Identifying hazards and assessing risks - WorkSafe.qld.gov",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-10",
+        "title": "New guidance supports safe BESS installation - Energy Safe Victoria",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-07",
+        "title": "Additional duties for principal contractors on construction projects - WorkSafe.qld.gov",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-07",
+        "title": "Create small-scale technology certificates - Clean Energy Regulator",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-08",
+        "title": "Workplace incident: side-by-side vehicle fatality - WorkSafe.qld.gov",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-11",
+        "title": "Published directions and notices - NOPSEMA",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-10",
+        "title": "Acts and regulations - NSW Government",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-08",
+        "title": "Restricted electrical licence – Completion of a refrigeration and air-conditioning bridging course - Western Australian Government",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-09",
+        "title": "Marine incident report: July – September 2026 - Australian Maritime Safety Authority",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-11",
+        "title": "Electrician (LV04 – LV10), QBuild Department of Housing, Local Government, Planning and Public Works - Smart jobs",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-10",
+        "title": "Plumbing Industry Insights - December 2026 - Building and Plumbing Commission",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-11",
+        "title": "The notified vape list: vaping goods for lawful supply in Australia - Therapeutic Goods Administration (TGA)",
+        "reason": "비규제·홍보성 자료"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-10",
+        "title": "AMSA services over the festive season - Australian Maritime Safety Authority",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-11",
+        "title": "Inspection Certificates Online - Department of Transport and Main Roads",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-08",
+        "title": "Apply for a new electrical licence/permit - Western Australian Government",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-07",
+        "title": "Application for AMSA Marine Surveyor accreditation (form 741) - Australian Maritime Safety Authority",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-11",
+        "title": "Department of Water and Environmental Regulation - Western Australian Government",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-11",
+        "title": "Hot water system discounts - energy.vic.gov.au",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-09",
+        "title": "National Asbestos Awareness Week - ACT WorkSafe",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-10",
+        "title": "Reforms to electricity network connection and cost recovery arrangements for data centres in NSW - NSW Climate and Energy Action",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-11",
+        "title": "Load restraint - SafeWork SA",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-07",
+        "title": "Infrastructure Compliance Officer - Cairns - Smart jobs",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-10",
+        "title": "Sydney Water Regulation 2025 - NSW Government",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-09",
+        "title": "Data Analyst - Careers Vic",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-10",
+        "title": "Sydney Water Regulation 2017 - NSW Government",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-07",
+        "title": "Regulations for cat and dog breeders - Agriculture Victoria",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-08",
+        "title": "Inspections: Manufacturer and Wholesaler Inspection Program - NSW Food Authority",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-10",
+        "title": "Regulators join forces to prosecute repeat offender – Mal Afrasiabi - Western Australian Government",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-08",
+        "title": "US study shows a link between high residential radon exposure and ovarian cancer in postmenopausal women - ARPANSA",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-07",
+        "title": "Infrastructure Compliance Officer - Cairns - Smart jobs",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-08",
+        "title": "Biomedical Engineer - Careers Vic",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-10",
+        "title": "Lowering of flags to mark one year since Bondi Beach attack - City of Darebin",
+        "reason": "규격 또는 규제 변경 신호 없음"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-09",
+        "title": "Volunteers thanked for community contributions - Surf Coast Shire",
+        "reason": "규격 또는 규제 변경 신호 없음"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-09",
+        "title": "Protect your identity during a data breach with DoTDirect - Transport WA",
+        "reason": "규격 또는 규제 변경 신호 없음"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-09",
+        "title": "Agenda of Ordinary Meeting - Tuesday, 15 December 2026 - Kiama Council",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-13",
+        "title": "Fire restrictions to begin in six outer Melbourne suburbs - Country Fire Authority | CFA",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-11",
+        "title": "Streamlined planning process – Waste and Circular Infrastructure Plan - NSW EPA",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-10",
+        "title": "Planned system maintenance for DTMI online systems - Transport WA",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-09",
+        "title": "Go FOGO these holidays! - Woollahra Council",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-09",
+        "title": "Applications open for Round 2 of the TRACK pilot program - www.infrastructure.gov.au",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-09",
+        "title": "Theft by employees - Victoria Police",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-08",
+        "title": "Infrastructure Compliance Officer - Cairns - Queensland Health",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-08",
+        "title": "Funded Projects - Linkage Projects 2026 round 1 - Australian Research Council (ARC)",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-11",
+        "title": "Open Studio Day : Artists in Residence Keroshin Govender and Kien Situ - Woollahra Council",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-08",
+        "title": "SIGMA TRADING MANAGEMENT PTY LTD; EIGENFLOW AI PTY LTD - Australian Research Council (ARC)",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-08",
+        "title": "Statutory Review of the New Vehicle Efficiency Standard - infrastructure.gov.au",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-10",
+        "title": "Technically Assured Organisation (TAO) Scheme - Transport for NSW",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-08",
+        "title": "Free Christmas parking has begun in Wangaratta CBD - Rural City of Wangaratta",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-07",
+        "title": "Ecuador Travel Advice & Safety - Smartraveller",
+        "reason": "비규제·홍보성 자료"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-10",
+        "title": "Health 2026 (Report 9: 2026–27) - Queensland Parliament",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "기타",
+        "category": "기타 국가 전기안전",
+        "date": "2026-12-09",
+        "title": "A G E N D A - Shire of Dardanup",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "미국",
+        "category": "UL",
+        "date": "2026-12-10",
+        "title": "UL 61010-1: Scope and US Conformity Checks - CASRAI",
+        "reason": "규격 또는 규제 변경 신호 없음"
+      },
+      {
+        "region": "한국",
+        "category": "KC",
+        "date": "2026-12-13",
+        "title": "KCL, 국내 KC 안전인증에서 국제 상호인정까지…기업 인증 선택권 넓힌...",
+        "reason": "KC: 법령·규격 변경 없음"
+      },
+      {
+        "region": "한국",
+        "category": "KC",
+        "date": "2026-12-08",
+        "title": "강서구, 위해제품 유통 차단 성과 인정…산업부 장관 표창",
+        "reason": "KC: 법령·규격 변경 없음"
+      },
+      {
+        "region": "한국",
+        "category": "KC",
+        "date": "2026-12-08",
+        "title": "【데일리 ESG 정책 브리핑】녹색제품 의무구매비율 추진·EU 공급망 실사...",
+        "reason": "KC: 전기용품 관련성 없음"
+      },
+      {
+        "region": "중국",
+        "category": "CCC",
+        "date": "2026-12-09",
+        "title": "到2028年我国将制修订消费品国标超四百项，智能、适老成重点 - 新京报",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "중국",
+        "category": "CCC",
+        "date": "2026-12-11",
+        "title": "充电宝乘机新规征求意见：3C认证拓展至国际（地区）航班 - ThePaper.cn",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "중국",
+        "category": "CCC",
+        "date": "2026-12-13",
+        "title": "光有3C认证不够了！坐飞机带充电宝要求再升级 - 广州日报新花城",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "중국",
+        "category": "CCC",
+        "date": "2026-12-12",
+        "title": "携充电宝乘机新规征求意见：不只要求3C认证，还要符合新国标 - 海报新闻",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "중국",
+        "category": "CCC",
+        "date": "2026-12-12",
+        "title": "坐飞机带充电宝要求再升级 需CCC认证加新国标 - 手机新浪网",
+        "reason": "규격 또는 규제 변경 신호 없음"
+      },
+      {
+        "region": "중국",
+        "category": "CCC",
+        "date": "2026-12-13",
+        "title": "坐飞机带充电宝要求拟再升级：不只要3C认证，所有旅客携带境内购买的充电宝均须符合新国标，不得在机上使用，严禁在托运行李中携带 - QQ News",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "중국",
+        "category": "CCC",
+        "date": "2026-12-13",
+        "title": "坐飞机带充电宝要求再升级，不仅要求3C认证，还要符合新国标，（陕视新闻） - 手机新浪网",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "중국",
+        "category": "CCC",
+        "date": "2026-12-12",
+        "title": "去年刚换的3C 充电宝，明年可能又得重新买|安克创新科技股份有限公司|民航局|充电宝|3C 认证|新国标_新浪新闻 - 手机新浪网",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "중국",
+        "category": "CCC",
+        "date": "2026-12-13",
+        "title": "有 3C 认证也可能被拦？充电宝乘机新规征求意见，出行前留意|民航局|充电宝|3C 认证|动态清单_新浪新闻 - 手机新浪网",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "중국",
+        "category": "CCC",
+        "date": "2026-12-12",
+        "title": "坐飞机带充电宝怕被扣？新国标升级后，这块黄色的能安心带上机|充电宝|移动电源|新国标|CCC 认证_新浪新闻 - 手机新浪网",
+        "reason": "규격 또는 규제 변경 신호 없음"
+      },
+      {
+        "region": "중국",
+        "category": "CCC",
+        "date": "2026-12-12",
+        "title": "坐飞机要带的充电宝要求再升级，不仅要有3C认证，还需要符合新的国标 #充电宝 新国标# ​ - 手机新浪网",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "중국",
+        "category": "CCC",
+        "date": "2026-12-13",
+        "title": "国家标准化管理委员会|中国民航局|充电宝|新国标|3C 认证 - 手机新浪网",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "중국",
+        "category": "CCC",
+        "date": "2026-12-08",
+        "title": "图解合规核验流程，艾比森发布LED显示屏3C认证查验指南 - 中华网",
+        "reason": "인증·전기전자 관련성 불충분"
+      },
+      {
+        "region": "국제",
+        "category": "ISO",
+        "date": "2026-12-10",
+        "title": "UL 61010-1: Scope and US Conformity Checks - CASRAI",
+        "reason": "규격 또는 규제 변경 신호 없음"
+      },
+      {
+        "region": "기타",
+        "category": "필리핀 PS·ICC",
+        "date": "2026-12-11",
+        "title": "DTI seeks public comment on product safety rules - Daily Guardian",
+        "reason": "규격 또는 규제 변경 신호 없음"
+      },
+      {
+        "region": "미국",
+        "category": "NRTL",
+        "date": "2026-12-10",
+        "title": "UL 61010-1: Scope and US Conformity Checks - CASRAI",
+        "reason": "규격 또는 규제 변경 신호 없음"
+      },
+      {
+        "region": "EU",
+        "category": "WEEE",
+        "date": "2026-12-11",
+        "title": "Further Circular Economy Act leak offers first insights into planned WEEE Regulation - EUWID Recycling and Waste Management",
+        "reason": "규격 또는 규제 변경 신호 없음"
+      }
+    ],
+    "certificationPublishedByRegion": {
+      "미국": 0,
+      "EU": 0,
+      "한국": 0,
+      "중국": 1,
+      "일본": 0,
+      "국제": 0,
+      "기타": 0
+    },
+    "failures": [
+      "미국/UL: Status code 429"
+    ]
+  }
+}
